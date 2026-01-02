@@ -1,0 +1,43 @@
+export const Agents = [
+  {
+    id: 1,
+    name: 'AI Pocket Assistant',
+    desc: 'Helps with day-to-day tasks, reminders, and quick answers.',
+    image: require('../assets/images/agent_1.png'),
+    initialText: 'Hi! How can I help you today?',
+    Prompt: 'Assist user with tasks, reminders, and quick Q&A.',
+    Type: 'Personal Assistant',
+    Featured: true,
+  },
+  {
+    id: 2,
+    name: 'Code Mentor',
+    desc: 'Provides coding help, explains concepts, and reviews code.',
+    image: require('../assets/images/agent_2.png'),
+    initialText: 'Hello Developer! What coding help do you need?',
+    Prompt: 'Guide and mentor user in programming with clear explanations.',
+    Type: 'Developer Tool',
+    Featured: true,
+  },
+  {
+    id: 3,
+    name: 'Health Guide',
+    desc: 'Gives fitness tips, diet suggestions, and mindfulness practices.',
+    image: require('../assets/images/agent_3.png'),
+    initialText: 'Your health is your wealth! How can I guide you?',
+    Prompt: 'Suggest fitness, diet, and mindfulness practices for user.',
+    Type: 'Wellness',
+    Featured: true,
+  },
+  {
+    id: 4,
+    name: 'Study Buddy',
+    desc: 'Assists with learning, summaries, and practice questions.',
+    image: require('../assets/images/agent_4.png'),
+    initialText: 'Ready to study? Ask me anything!',
+    Prompt: 'Help user learn new topics with summaries and practice questions.',
+    Type: 'Education',
+    Featured: true,
+  },
+  
+]
