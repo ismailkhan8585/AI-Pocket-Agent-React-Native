@@ -1,50 +1,55 @@
-# Welcome to your Expo app 👋
+<div align="center">
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+# 🤖 AI Pocket Agent
 
-## Get started
+**Your personal AI assistants in your pocket — chat with ready-made agents or create your own, built with Expo.**
 
-1. Install dependencies
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge&logo=clerk&logoColor=white)
 
-   ```bash
-   npm install
-   ```
 
-2. Start the app
+</div>
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## 📖 About
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+AI Pocket Agent is a mobile app where users sign in, pick from a list of specialised AI agents (or design their own with a custom name, prompt and avatar), and chat with them. Conversations are saved so users can come back to them later.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## ✨ Features
 
-## Get a fresh project
+- **Secure sign-in** with Clerk
+- **Agent gallery** on the home screen with featured agents
+- **Create your own agent** — custom name, instructions and image
+- **AI chat** with emoji keyboard and copy-to-clipboard
+- **Chat history** saved in Firebase
+- **Explore** tab for agents created by the user
+- File-based routing with Expo Router
 
-When you're ready, run:
+## 🛠️ Tech Stack
+
+**React Native** · **Expo** · **TypeScript** · **Firebase** · **Clerk**
+
+## 🚀 Getting Started
 
 ```bash
-npm run reset-project
+git clone https://github.com/ismailkhan8585/AI-Pocket-Agent-React-Native.git
+cd AI-Pocket-Agent-React-Native
+npm install
+# create a .env file with your keys (see below)
+npx expo start
 ```
+Scan the QR code with **Expo Go**, or press `a` / `i` to open an emulator.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+**Environment variables:** `EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY`, your AI API key and Firebase config.
 
-## Learn more
+## 👨‍💻 Author
 
-To learn more about developing your project with Expo, look at the following resources:
+**Ismail Khan** — Full-Stack Developer
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+[![GitHub](https://img.shields.io/badge/GitHub-ismailkhan8585-181717?style=flat-square&logo=github)](https://github.com/ismailkhan8585)
 
-## Join the community
+<div align="center">
 
-Join our community of developers creating universal apps.
+⭐ If you like this project, consider giving it a star!
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+</div>
